@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>SM-Duknang</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<!--Header start-->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+
+    <div class="container-fluid py-2">
+
+        <!-- Logo -->
+        <a class="navbar-brand ps-lg-5" href="index.html">
+            <img src="assets/img/logo2.png" style="max-width: 200px;" alt="Logo">
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="menu">
+
+            <!-- Center Menu -->
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link mx-2 active">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#" class="nav-link mx-2">About</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link mx-2 dropdown-toggle"
+                       role="button"
+                       data-bs-toggle="dropdown">
+                        Shop
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Man</a></li>
+                        <li><a class="dropdown-item" href="#">Woman</a></li>
+                        <li><a class="dropdown-item" href="#">Kids</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#" class="nav-link mx-2">Contact</a>
+                </li>
+
+            </ul>
+
+            <!-- Right Side -->
+            <div class="d-flex align-items-center gap-3 ms-auto pe-lg-4">
+
+                <!-- Search -->
+                <form class="d-flex">
+                    <input class="form-control me-2"
+                           type="search"
+                           placeholder="Search">
+
+                    <button class="btn btn-outline-success" type="submit">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+
+                <!-- Buttons -->
+                <a href="#" class="btn btn-outline-primary">Sign Up</a>
+
+                <a href="#" class="btn btn-outline-dark">Login</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+<!--Header end-->
+
+<!--Details section start-->
+<!-- PRODUCT DETAILS -->
+<section class="product-details py-5">
+
+    <div class="container">
+
+        <nav aria-label="breadcrumb" class="mt-3">
+
+            <ol class="breadcrumb bg-light px-3 py-2 rounded">
+
+                <li class="breadcrumb-item">
+                    <a href="#">Home</a>
+                </li>
+
+                <li class="breadcrumb-item">
+                    <a href="#">Product</a>
+                </li>
+
+                <li class="breadcrumb-item active" aria-current="page">
+                    Product Details
+                </li>
+
+            </ol>
+
+        </nav>
+
+        <div class="row">
+
+            <!-- LEFT: PRODUCT IMAGES CARD -->
+            <div class="col-lg-5 mt-5">
+
+                <div class="">
+
+                    <!-- Main Image -->
+                    <div class="mb-3">
+                        <img id="mainImage"
+                             class="card-img img-fluid"
+                             src="assets/img/big1.jpg"
+                             alt="Product Image">
+                    </div>
+
+                    <!-- Thumbnails -->
+                    <div class="row g-2">
+
+                        <div class="col-3">
+                            <img class="img-fluid thumb-img"
+                                 src="assets/img/big1.jpg"
+                                 onclick="changeImage(this)">
+                        </div>
+
+                        <div class="col-3">
+                            <img class="img-fluid thumb-img"
+                                 src="assets/img/big2.jpg"
+                                 onclick="changeImage(this)">
+                        </div>
+
+                        <div class="col-3">
+                            <img class="img-fluid thumb-img"
+                                 src="assets/img/big3.jpg"
+                                 onclick="changeImage(this)">
+                        </div>
+
+                        <div class="col-3">
+                            <img class="img-fluid thumb-img"
+                                 src="assets/img/big4.jpg"
+                                 onclick="changeImage(this)">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT: PRODUCT INFO CARD -->
+            <div class="col-lg-6 mt-5">
+
+                <div class="card p-4">
+
+                    <h2 class="mb-2">Premium Traditional Panjabi</h2>
+
+                    <h4 class="text-danger mb-3">৳ 1,850</h4>
+
+                    <p class="text-muted">
+                        Elegant traditional Panjabi made from premium cotton fabric.
+                        Perfect for Eid, weddings, and cultural occasions.
+                    </p>
+
+                    <!-- Size -->
+                    <div class="mb-3">
+                        <label class="form-label">Select Size</label>
+                        <select class="form-select w-50">
+                            <option>Select Size</option>
+                            <option>S</option>
+                            <option>M</option>
+                            <option>L</option>
+                            <option>XL</option>
+                        </select>
+                    </div>
+
+                    <!-- Quantity -->
+                    <div class="mb-4">
+                        <label class="form-label">Quantity</label>
+
+                        <div class="d-flex align-items-center">
+
+                            <button class="btn btn-outline-dark qty-minus">−</button>
+
+                            <input type="text"
+                                   class="form-control text-center mx-2 qty-input"
+                                   value="1"
+                                   style="width:70px;">
+
+                            <button class="btn btn-outline-dark qty-plus">+</button>
+
+                        </div>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="d-flex gap-3 mb-4">
+                        <button class="btn btn-primary px-4">Add to Cart</button>
+                        <button class="btn btn-dark px-4">Buy Now</button>
+                    </div>
+
+                    <!-- Extra Info -->
+                    <ul class="list-unstyled mb-0">
+                        <li><strong>Category:</strong> Panjabi</li>
+                        <li><strong>Fabric:</strong> Cotton</li>
+                        <li><strong>Occasion:</strong> Festival Wear</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PRODUCT TABS -->
+<section class="product-tabs py-5">
+
+    <div class="container">
+
+        <ul class="nav nav-tabs">
+
+            <li class="nav-item">
+                <button class="nav-link active"
+                        data-bs-toggle="tab"
+                        data-bs-target="#desc">
+                    Description
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#info">
+                    Additional Info
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#review">
+                    Reviews
+                </button>
+            </li>
+
+        </ul>
+
+        <div class="tab-content border p-4">
+
+            <div class="tab-pane fade show active" id="desc">
+
+                <p>
+                    This premium traditional Panjabi is made from
+                    high-quality cotton fabric that ensures comfort
+                    and durability. Ideal for festive and formal occasions.
+                </p>
+
+            </div>
+
+            <div class="tab-pane fade" id="info">
+
+                <table class="table">
+
+                    <tr>
+                        <th>Fabric</th>
+                        <td>Cotton</td>
+                    </tr>
+
+                    <tr>
+                        <th>Fit</th>
+                        <td>Regular</td>
+                    </tr>
+
+                    <tr>
+                        <th>Care</th>
+                        <td>Hand Wash</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+            <div class="tab-pane fade" id="review">
+
+                <p>⭐⭐⭐⭐⭐ Excellent product quality.</p>
+                <p>⭐⭐⭐⭐ Very comfortable to wear.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RELATED PRODUCTS -->
+<section class="related-products py-5">
+
+    <div class="container">
+
+        <h3 class="mb-4 text-center">
+            Related Products
+        </h3>
+
+        <div class="row">
+
+            <!-- Product Card -->
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="assets/img/w1.jpg"
+                         class="card-img-top">
+
+                    <div class="card-body text-center">
+
+                        <h6>Classic Panjabi</h6>
+
+                        <p class="text-danger">
+                            ৳ 1,650
+                        </p>
+
+                        <button class="btn btn-outline-primary btn-sm">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="assets/img/w2.jpg"
+                         class="card-img-top">
+
+                    <div class="card-body text-center">
+
+                        <h6>Festival Panjabi</h6>
+
+                        <p class="text-danger">
+                            ৳ 1,750
+                        </p>
+
+                        <button class="btn btn-outline-primary btn-sm">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="assets/img/w3.jpg"
+                         class="card-img-top">
+
+                    <div class="card-body text-center">
+
+                        <h6>Modern Panjabi</h6>
+
+                        <p class="text-danger">
+                            ৳ 1,850
+                        </p>
+
+                        <button class="btn btn-outline-primary btn-sm">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="assets/img/w4.jpg"
+                         class="card-img-top">
+
+                    <div class="card-body text-center">
+
+                        <h6>Elegant Panjabi</h6>
+
+                        <p class="text-danger">
+                            ৳ 1,950
+                        </p>
+
+                        <button class="btn btn-outline-primary btn-sm">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--Details section end-->
+
+<!--Footer start-->
+<footer class="bg-dark text-light pt-5">
+
+    <div class="container-fluid px-5">
+
+        <div class="row g-4">
+
+            <!-- Brand -->
+            <div class="col-md-3 ">
+                <h4>SmDuknang</h4>
+                <hr>
+
+                <p>
+                    SmDuknang is a traditional clothing brand in Bangladesh, offering beautifully crafted ethnic wear that blends cultural heritage with modern style.
+                </p>
+
+                <h5>Stay Connected</h5>
+
+                <div class="social-icons mt-3">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-solid fa-phone"></i>
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+            </div>
+
+            <!-- Customer Service -->
+            <div class="col-md-3 ">
+                <h4>Customer Service</h4>
+                <hr>
+
+                <ul class="footer-links">
+                    <li>Privacy & Policy</li>
+                    <li>Terms and Conditions</li>
+                    <li>Help Center</li>
+                    <li>Transaction Services Agreement</li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-md-3 ">
+                <h4>Contact</h4>
+                <hr>
+
+                <p><i class="fa-solid fa-phone text-info"></i> +08801880318828</p>
+                <p><i class="fa-solid fa-phone text-info"></i> +08801866699504</p>
+
+                <p>
+                    <i class="fa-solid fa-envelope text-info"></i>
+                    <a href="mailto:sumueltripura77@gmail.com">sumueltripura77@gmail.com</a>
+                </p>
+            </div>
+
+            <!-- Address -->
+            <div class="col-md-3 ">
+                <h4>Address</h4>
+                <hr>
+
+                <p>Ka-21 South Kuril, Dhaka 1229</p>
+
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d27719.88759394791!2d90.4200192!3d23.805952!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sbd!4v1777237303292!5m2!1sen!2sbd" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="text-center py-3 mt-4 border-top border-secondary">
+        <p>© 2026 SmDuknang. All rights reserved. Developed by SUMUEL TRIPURA.</p>
+    </div>
+
+</footer>
+<!--Footer end-->
+
+<script src="assets/js/bootstrap.bundle.js"></script>
+<script src="assets/js/custom.js"></script>
+</body>
+</html>
