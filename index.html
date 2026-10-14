@@ -8,155 +8,502 @@
     <title>SM-Duknang</title>
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-  <!--Header start-->
-  <nav class="navbar navbar-expand-lg navbar-light bg-light">
 
-      <div class="container-fluid py-2">
+<!-- HEADER START -->
+<header class="header">
 
-          <!-- Logo -->
-          <a class="navbar-brand ps-lg-5" href="#">
-              <img src="assets/img/logo2.png" style="max-width: 200px;" alt="Logo">
-          </a>
+    <!-- TOP HEADER -->
+    <div class="header__top d-none d-lg-block">
 
-          <!-- Mobile Toggle -->
-          <button class="navbar-toggler"
-                  type="button"
-                  data-bs-toggle="collapse"
-                  data-bs-target="#menu">
-              <span class="navbar-toggler-icon"></span>
-          </button>
+        <div class="container">
 
-          <!-- Menu -->
-          <div class="collapse navbar-collapse" id="menu">
+            <div class="row align-items-center">
 
-              <!-- Center Menu -->
-              <ul class="navbar-nav mx-auto">
+                <!-- LEFT -->
+                <div class="col-lg-6">
 
-                  <li class="nav-item">
-                      <a href="#" class="nav-link mx-2 active">Home</a>
-                  </li>
+                    <div class="top-contact">
 
-                  <li class="nav-item">
-                      <a href="about.html" class="nav-link mx-2">About</a>
-                  </li>
+                        <a href="tel:+8801516539289">
 
-                  <li class="nav-item dropdown">
-                      <a href="#" class="nav-link mx-2 dropdown-toggle"
-                         role="button"
-                         data-bs-toggle="dropdown">
-                          Shop
-                      </a>
+                            <i class="fa-solid fa-phone"></i>
+                            +8801516539289
 
-                      <ul class="dropdown-menu">
-                          <li><a class="dropdown-item" href="#">Man</a></li>
-                          <li><a class="dropdown-item" href="#">Woman</a></li>
-                          <li><a class="dropdown-item" href="#">Kids</a></li>
-                      </ul>
-                  </li>
+                        </a>
 
-                  <li class="nav-item">
-                      <a href="#" class="nav-link mx-2">Contact</a>
-                  </li>
+                        <a href="track-order.html">
 
-              </ul>
+                            <i class="fa-solid fa-truck-fast"></i>
+                            Track Your Order
 
-              <!-- Right Side -->
-              <div class="d-flex align-items-center gap-3 ms-auto pe-lg-4">
+                        </a>
 
-                  <!-- Search -->
-                  <form class="d-flex">
-                      <input class="form-control me-2"
-                             type="search"
-                             placeholder="Search">
+                    </div>
 
-                      <button class="btn btn-outline-success" type="submit">
-                          <i class="fa-solid fa-magnifying-glass"></i>
-                      </button>
-                  </form>
+                </div>
 
-                  <!-- Buttons -->
-                  <a href="#" class="btn btn-outline-primary">Sign Up</a>
+                <!-- RIGHT -->
+                <div class="col-lg-6">
 
-                  <a href="#" class="btn btn-outline-dark">Login</a>
+                    <div class="header__top__right">
 
-              </div>
+                        <!-- LANGUAGE -->
+                        <div class="dropdown">
 
-          </div>
+                            <button class="top-btn dropdown-toggle"
+                                    type="button"
+                                    data-bs-toggle="dropdown">
 
-      </div>
+                                English
 
-  </nav>
-  <!--Header end-->
+                            </button>
+
+                            <ul class="dropdown-menu">
+
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        English
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        বাংলা
+                                    </a>
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                        <!-- AUTH -->
+                        <div class="header__top__links">
+
+                            <a href="register.html">
+                                Register
+                            </a>
+
+                            <a href="login.html">
+                                Sign In
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg main-navbar">
+
+        <div class="container position-relative">
+
+            <!-- MOBILE MENU BUTTON -->
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainMenu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <!-- LOGO -->
+            <a class="navbar-brand header__logo"
+               href="index.html">
+
+                <img src="assets/img/logo2.png"
+                     alt="Logo">
+
+            </a>
+
+            <!-- MOBILE RIGHT ICONS -->
+            <div class="mobile-icons d-lg-none">
+
+                <!-- SEARCH -->
+                <a href="#searchBox"
+                   data-bs-toggle="collapse">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <!-- CART -->
+                <a href="#"
+                   class="cart-icon"
+                   data-bs-toggle="offcanvas"
+                   data-bs-target="#cartSidebar">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>2</span>
+
+                </a>
+
+            </div>
+
+            <!-- MENU -->
+            <div class="collapse navbar-collapse"
+                 id="mainMenu">
+
+                <!-- MOBILE TOP -->
+                <div class="mobile-menu-header d-lg-none">
+
+                    <h5>
+                        MENU
+                    </h5>
+
+                    <button class="mobile-close"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#mainMenu">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+                <!-- NAVIGATION -->
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                           href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="shop-grid.html">
+                            Shop
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- MOBILE EXTRA -->
+                <div class="mobile-menu-bottom d-lg-none">
+
+                    <!-- ICONS -->
+                    <div class="mobile-menu-icons">
+
+                        <a href="wishlist.html">
+
+                            <i class="fa-regular fa-heart"></i>
+                            Wishlist
+
+                        </a>
+
+                        <a href="compare.html">
+
+                            <i class="fa-solid fa-code-compare"></i>
+                            Compare
+
+                        </a>
+
+                    </div>
+
+                    <!-- LANGUAGE -->
+                    <div class="dropdown mobile-language">
+
+                        <button class="mobile-language-btn dropdown-toggle"
+                                type="button"
+                                data-bs-toggle="dropdown">
+
+                            Language
+
+                        </button>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    English
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    বাংলা
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- CONTACT -->
+                    <div class="mobile-contact">
+
+                        <a href="tel:+8801516539289">
+
+                            <i class="fa-solid fa-phone"></i>
+                            +8801516539289
+
+                        </a>
+
+                        <a href="#">
+
+                            <i class="fa-solid fa-truck-fast"></i>
+                            Track Your Order
+
+                        </a>
+
+                    </div>
+
+                    <!-- AUTH -->
+                    <div class="mobile-auth">
+
+                        <a href="register.html">
+                            Register
+                        </a>
+
+                        <a href="login.html">
+                            Sign In
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- DESKTOP ICONS -->
+                <div class="header__nav__option d-none d-lg-flex">
+
+                    <a href="#searchBox"
+                       data-bs-toggle="collapse">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="wishlist.html">
+                        <i class="fa-regular fa-heart"></i>
+                    </a>
+
+                    <a href="compare.html">
+                        <i class="fa-solid fa-code-compare"></i>
+                    </a>
+
+                    <a href="#"
+                       class="cart-icon"
+                       data-bs-toggle="offcanvas"
+                       data-bs-target="#cartSidebar">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>2</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div class="collapse search-bar" id="searchBox">
+
+        <div class="container py-3">
+
+            <form action="shop-grid.html">
+
+                <div class="input-group">
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Search products...">
+
+                    <button class="btn btn-success"
+                            type="submit">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+</header>
+<!-- HEADER END -->
 
   <!--Banner start-->
-    <section class="">
-        <div class="container-fluid p-0">
-            <div class="row">
-                <div class="col-md-12">
-                    <div class="carousel" id="carouselExampleCaption">
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="assets/img/banner-1.jpg" class="d-block w-100" alt="">
-                                <div class="carousel-caption text-white fw-bold">
-                                    <h1></h1>
-                                </div>
-                            </div>
-                            <div class="carousel-item ">
-                                <img src="assets/img/banner-2.jpg" class="d-block w-100 " alt="">
-                                <div class="carousel-caption text-white fw-bold">
-                                    <h1>Summer Collection</h1>
-                                </div>
-                            </div>
-                            <div class="carousel-item ">
-                                <img src="assets/img/banner-3.png" class="d-block w-100" alt="">
-                                <div class="carousel-caption text-white fw-bold">
-                                    <h1>Summer Collection</h1>
-                                </div>
-                            </div>
-                            <div class="carousel-item ">
-                                <img src="assets/img/banner-4.png" class="d-block w-100" alt="">
-                                <div class="carousel-caption text-white fw-bold">
-                                    <h1>Summer Collection</h1>
-                                </div>
-                            </div>
-                            <button type="button" class="carousel-control-prev" data-bs-target="#carouselExampleCaption" data-bs-slide="prev">
-                                <span class="carousel-control-prev-icon"></span>
-                            </button>
-                            <button type="button" class="carousel-control-next" data-bs-target="#carouselExampleCaption" data-bs-slide="next">
-                                <span  class="carousel-control-next-icon"></span>
-                            </button>
-                        </div>
-                    </div>
-                </div>
+<section>
+    <div class="container-fluid p-0">
+
+        <div id="carouselExampleCaption"
+             class="carousel slide"
+             data-bs-ride="carousel">
+
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+
+                <button type="button"
+                        data-bs-target="#carouselExampleCaption"
+                        data-bs-slide-to="0"
+                        class="active">
+                </button>
+
+                <button type="button"
+                        data-bs-target="#carouselExampleCaption"
+                        data-bs-slide-to="1">
+                </button>
+
+                <button type="button"
+                        data-bs-target="#carouselExampleCaption"
+                        data-bs-slide-to="2">
+                </button>
+
+                <button type="button"
+                        data-bs-target="#carouselExampleCaption"
+                        data-bs-slide-to="3">
+                </button>
+
             </div>
+
+            <div class="carousel-inner">
+
+                <!-- ITEM 1 -->
+                <div class="carousel-item active">
+
+                    <img src="assets/img/banner-1.jpg"
+                         class="d-block w-100 banner-img"
+                         alt="Banner 1">
+
+                    <div class="carousel-caption">
+                        <h1>New Fashion Collection</h1>
+                        <p>Discover premium styles for every season</p>
+
+                        <a href="shop-grid.html"
+                           class="btn btn-success px-4 py-2">
+                            Shop Now
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- ITEM 2 -->
+                <div class="carousel-item">
+
+                    <img src="assets/img/banner-2.jpg"
+                         class="d-block w-100 banner-img"
+                         alt="Banner 2">
+
+                    <div class="carousel-caption">
+                        <h1>Summer Collection</h1>
+                        <p>Trendy outfits with modern comfort</p>
+                    </div>
+
+                </div>
+
+                <!-- ITEM 3 -->
+                <div class="carousel-item">
+
+                    <img src="assets/img/banner-3.png"
+                         class="d-block w-100 banner-img"
+                         alt="Banner 3">
+
+                    <div class="carousel-caption">
+                        <h1>Men's Exclusive Wear</h1>
+                    </div>
+
+                </div>
+
+                <!-- ITEM 4 -->
+                <div class="carousel-item">
+
+                    <img src="assets/img/banner-4.png"
+                         class="d-block w-100 banner-img"
+                         alt="Banner 4">
+
+                    <div class="carousel-caption">
+                        <h1>Accessories Collection</h1>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PREV -->
+            <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#carouselExampleCaption"
+                    data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+
+            </button>
+
+            <!-- NEXT -->
+            <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#carouselExampleCaption"
+                    data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+
+            </button>
+
         </div>
-    </section>
+
+    </div>
+</section>
   <!--Banner end-->
 
-  <!--Product Feature Section Start -->
+  <!--Category Feature Section Start -->
   <section class="mt-4 feature-align bg-body-secondary">
       <div class="container-fluid">
           <div class="row">
               <div class="col-md-12">
                   <ul>
                       <li class="feature">
-                          <a href="">MAN</a>
+                          <a href="#">MAN</a>
                       </li>
+
                       <li class="feature">
-                          <a href="">WOMAN</a>
+                          <a href="#">WOMAN</a>
                       </li>
+
                       <li class="feature">
-                          <a href="">KIDS</a>
+                          <a href="#">KIDS</a>
+                      </li>
+
+                      <li class="feature">
+                          <a href="#">ACCESSORIES</a>
                       </li>
                   </ul>
               </div>
           </div>
       </div>
   </section>
+  <!--Category Feature Section End -->
 
+<!-- SECTION TITLE -->
   <section class="py-5 bg-light">
       <div class="container text-center">
           <h3 class="section-title mb-3">
@@ -167,141 +514,323 @@
 
   </section>
 
-  <section class="p-5">
-      <div class="container">
-          <div class="row g-4">
-              <div class="col-lg-3 col-md-6 col-sm-12">
-                  <div class="card product-card">
-                      <a href="shop-details.html" class="product-link">
-                          <div class="product-img">
-                              <img src="assets/img/big1.jpg" class="card-img-top">
-                          </div>
-                      </a>
-                      <div class="card-body text-center">
-                          <a href="shop-details.html" class="product-link">
-                              <h5>Mens Premium T-Shirt- Mirage</h5>
-                          </a>
-                          <p class="price">$25.00</p>
-                      </div>
-                  </div>
-              </div>
-              <div class="col-lg-3 col-md-6 col-sm-12">
-                  <div class="card product-card">
-                      <a href="shop-details.html" class="product-link">
-                          <div class="product-img">
-                              <img src="assets/img/big2.jpg" class="card-img-top">
-                          </div>
-                      </a>
-                      <div class="card-body text-center">
-                          <a href="shop-details.html" class="product-link">
-                              <h5>Mens Premium T-Shirt- Mirage</h5>
-                          </a>
-                          <p class="price">$25.00</p>
-                      </div>
-                  </div>
-              </div>
-              <div class="col-lg-3 col-md-6 col-sm-12">
-                  <div class="card product-card">
-                      <a href="shop-details.html" class="product-link">
-                          <div class="product-img">
-                              <img src="assets/img/big3.jpg" class="card-img-top">
-                          </div>
-                      </a>
-                      <div class="card-body text-center">
-                          <a href="shop-details.html" class="product-link">
-                              <h5>Mens Premium T-Shirt- Mirage</h5>
-                          </a>
-                          <p class="price">$25.00</p>
-                      </div>
-                  </div>
-              </div>
-              <div class="col-lg-3 col-md-6 col-sm-12">
-                  <div class="card product-card">
-                      <a href="shop-details.html" class="product-link">
-                          <div class="product-img">
-                              <img src="assets/img/big4.jpg" class="card-img-top">
-                          </div>
-                      </a>
-                      <div class="card-body text-center">
-                          <a href="shop-details.html" class="product-link">
-                              <h5>Mens Premium T-Shirt- Mirage</h5>
-                          </a>
-                          <p class="price">$25.00</p>
-                      </div>
-                  </div>
-              </div>
-              <div class="col-lg-3 col-md-6 col-sm-12">
-                  <div class="card product-card">
-                      <a href="" class="product-link">
-                          <div class="product-img">
-                              <img src="assets/img/w11.jpg" class="card-img-top">
-                          </div>
-                      </a>
-                      <div class="card-body text-center">
-                          <a href="" class="product-link">
-                              <h5>Womens Premium Kurti - Neelika</h5>
-                          </a>
-                          <p class="price">$25.00</p>
-                      </div>
-                  </div>
-              </div>
-              <div class="col-lg-3 col-md-6 col-sm-12">
-                  <div class="card product-card">
-                      <a href="shop-details.html" class="product-link">
-                          <div class="product-img">
-                              <img src="assets/img/w12.jpg" class="card-img-top">
-                          </div>
-                      </a>
-                      <div class="card-body text-center">
-                          <a href="shop-details.html" class="product-link">
-                              <h5>Womens Premium Kurti - Neelika</h5>
-                          </a>
-                          <p class="price">$25.00</p>
-                      </div>
-                  </div>
-              </div>
-              <div class="col-lg-3 col-md-6 col-sm-12">
-                  <div class="card product-card">
-                      <a href="shop-details.html" class="product-link">
-                          <div class="product-img">
-                              <img src="assets/img/w13.jpeg" class="card-img-top">
-                          </div>
-                      </a>
-                      <div class="card-body text-center">
-                          <a href="shop-details.html" class="product-link">
-                              <h5>Womens Premium Kurti - Neelika</h5>
-                          </a>
-                          <p class="price">$25.00</p>
-                      </div>
-                  </div>
-              </div>
-              <div class="col-lg-3 col-md-6 col-sm-12">
-                  <div class="card product-card">
-                      <a href="shop-details.html" class="product-link">
-                          <div class="product-img">
-                              <img src="assets/img/w14.jpg" class="card-img-top">
-                          </div>
-                      </a>
-                      <div class="card-body text-center">
-                          <a href="shop-details.html" class="product-link">
-                              <h5>Womens Premium Kurti - Neelika</h5>
-                          </a>
-                          <p class="price">$25.00</p>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </div>
-      <div class="text-center mt-4">
+<!-- PRODUCTS SECTION -->
+  <section class="products-section py-5">
 
-          <a href="" class="btn btn-dark px-5 py-2">
-              View All Products →
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- PRODUCT 1 -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+
+                <div class="card product-card h-100 border-0 shadow-sm position-relative">
+
+                    <span class="badge bg-danger position-absolute m-2">Best Seller</span>
+
+                    <a href="shop-details.html">
+                        <img src="assets/img/big1.jpg" class="card-img-top product-img" alt="">
+                    </a>
+
+                    <div class="product-actions">
+                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a href="#"><i class="fa-solid fa-code-compare"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </div>
+
+                    <div class="card-body text-center">
+
+                        <a href="shop-details.html" class="product-title d-block text-dark fw-semibold text-decoration-none mb-2">
+                            Mens Premium T-shirt
+                        </a>
+
+                        <p class="text-success fw-bold mb-2">
+                            <i class="fa-solid fa-bangladeshi-taka-sign"></i> 2,500
+                        </p>
+
+                        <a href="shop-details.html" class="btn btn-outline-dark btn-sm">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT 2 -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+
+                <div class="card product-card h-100 border-0 shadow-sm position-relative">
+
+                    <span class="badge bg-primary position-absolute m-2">New</span>
+
+                    <a href="shop-details.html">
+                        <img src="assets/img/big2.jpg" class="card-img-top product-img" alt="">
+                    </a>
+
+                    <div class="product-actions">
+                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a href="#"><i class="fa-solid fa-code-compare"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </div>
+
+                    <div class="card-body text-center">
+
+                        <a href="shop-details.html" class="product-title d-block text-dark fw-semibold text-decoration-none mb-2">
+                            Casual Hoodie
+                        </a>
+
+                        <p class="text-success fw-bold mb-2">
+                            <i class="fa-solid fa-bangladeshi-taka-sign"></i> 3,000
+                        </p>
+
+                        <a href="shop-details.html" class="btn btn-outline-dark btn-sm">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT 3 -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+
+                <div class="card product-card h-100 border-0 shadow-sm position-relative">
+
+                    <a href="shop-details.html">
+                        <img src="assets/img/big3.jpg" class="card-img-top product-img" alt="">
+                    </a>
+
+                    <div class="product-actions">
+                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a href="#"><i class="fa-solid fa-code-compare"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </div>
+
+                    <div class="card-body text-center">
+
+                        <a href="shop-details.html" class="product-title d-block text-dark fw-semibold text-decoration-none mb-2">
+                            Premium Panjabi
+                        </a>
+
+                        <p class="text-success fw-bold mb-2">
+                            <i class="fa-solid fa-bangladeshi-taka-sign"></i> 2,800
+                        </p>
+
+                        <a href="shop-details.html" class="btn btn-outline-dark btn-sm">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT 4 -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+
+                <div class="card product-card h-100 border-0 shadow-sm position-relative">
+
+                    <a href="shop-details.html">
+                        <img src="assets/img/big4.jpg" class="card-img-top product-img" alt="">
+                    </a>
+
+                    <div class="product-actions">
+                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a href="#"><i class="fa-solid fa-code-compare"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </div>
+
+                    <div class="card-body text-center">
+
+                        <a href="shop-details.html" class="product-title d-block text-dark fw-semibold text-decoration-none mb-2">
+                            Stylish Shirt
+                        </a>
+
+                        <p class="text-success fw-bold mb-2">
+                            <i class="fa-solid fa-bangladeshi-taka-sign"></i> 2,200
+                        </p>
+
+                        <a href="shop-details.html" class="btn btn-outline-dark btn-sm">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT 5 -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+
+                <div class="card product-card h-100 border-0 shadow-sm position-relative">
+
+                    <span class="badge bg-danger position-absolute m-2">Hot</span>
+
+                    <a href="shop-details.html">
+                        <img src="assets/img/w11.jpg" class="card-img-top product-img" alt="">
+                    </a>
+
+                    <div class="product-actions">
+                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a href="#"><i class="fa-solid fa-code-compare"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </div>
+
+                    <div class="card-body text-center">
+
+                        <a href="shop-details.html" class="product-title d-block text-dark fw-semibold text-decoration-none mb-2">
+                            Women Kurti
+                        </a>
+
+                        <p class="text-success fw-bold mb-2">
+                            <i class="fa-solid fa-bangladeshi-taka-sign"></i> 1,800
+                        </p>
+
+                        <a href="shop-details.html" class="btn btn-outline-dark btn-sm">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT 6 -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+
+                <div class="card product-card h-100 border-0 shadow-sm position-relative">
+
+                    <a href="shop-details.html">
+                        <img src="assets/img/w12.jpg" class="card-img-top product-img" alt="">
+                    </a>
+
+                    <div class="product-actions">
+                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a href="#"><i class="fa-solid fa-code-compare"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </div>
+
+                    <div class="card-body text-center">
+
+                        <a href="shop-details.html" class="product-title d-block text-dark fw-semibold text-decoration-none mb-2">
+                            Designer Kurti
+                        </a>
+
+                        <p class="text-success fw-bold mb-2">
+                            <i class="fa-solid fa-bangladeshi-taka-sign"></i> 2,000
+                        </p>
+
+                        <a href="shop-details.html" class="btn btn-outline-dark btn-sm">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT 7 -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+
+                <div class="card product-card h-100 border-0 shadow-sm position-relative">
+
+                    <span class="badge bg-warning text-dark position-absolute m-2">Sale</span>
+
+                    <a href="shop-details.html">
+                        <img src="assets/img/w13.jpeg" class="card-img-top product-img" alt="">
+                    </a>
+
+                    <div class="product-actions">
+                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a href="#"><i class="fa-solid fa-code-compare"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </div>
+
+                    <div class="card-body text-center">
+
+                        <a href="shop-details.html" class="product-title d-block text-dark fw-semibold text-decoration-none mb-2">
+                            Elegant Kurti
+                        </a>
+
+                        <p class="text-success fw-bold mb-2">
+                            <i class="fa-solid fa-bangladeshi-taka-sign"></i> 1,950
+                        </p>
+
+                        <a href="shop-details.html" class="btn btn-outline-dark btn-sm">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT 8 -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+
+                <div class="card product-card h-100 border-0 shadow-sm position-relative">
+
+                    <a href="shop-details.html">
+                        <img src="assets/img/w14.jpg" class="card-img-top product-img" alt="">
+                    </a>
+
+                    <div class="product-actions">
+                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a href="#"><i class="fa-solid fa-code-compare"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </div>
+
+                    <div class="card-body text-center">
+
+                        <a href="shop-details.html" class="product-title d-block text-dark fw-semibold text-decoration-none mb-2">
+                            Premium Kurti
+                        </a>
+
+                        <p class="text-success fw-bold mb-2">
+                            <i class="fa-solid fa-bangladeshi-taka-sign"></i> 2,300
+                        </p>
+
+                        <a href="shop-details.html" class="btn btn-outline-dark btn-sm">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+      <!-- VIEW ALL -->
+      <div class="text-center mt-5">
+
+          <a href="shop-grid.html"
+             class="btn btn-dark px-4 py-2 rounded-pill">
+
+              View All Products
+              <i class="fa-solid fa-arrow-right ms-2"></i>
+
           </a>
 
       </div>
-  </section>
-  <!-- Product Feature Section end -->
-  <section class="py-5 offer-section">
+
+
+</section>
+<!-- PRODUCTS SECTION END-->
+
+<!-- OFFER SECTION -->
+  <section class="py-5 bg-gradient offer-section">
 
       <div class="container">
 
@@ -340,8 +869,11 @@
           </div>
       </div>
   </section>
-  <section class="accessories-banner py-5"
-           style="background: linear-gradient(90deg, #f8f9ff 0%, #ffffff 100%);">
+<!-- OFFER SECTION END-->
+
+
+<!-- ACCESSORIES SECTION -->
+  <section class="accessories-banner bg-secondary-subtle py-5">
       <div class="container">
           <div class="row align-items-center">
 
@@ -378,94 +910,153 @@
           </div>
       </div>
   </section>
+
   <section class="py-5 bg-light">
 
-      <div class="container">
+    <div class="container">
 
-          <!-- Title -->
-          <div class="text-center mb-5">
-              <h2>Accessories Collection</h2>
-              <p class="text-muted">
-                  Complete your style with premium accessories
-              </p>
-          </div>
+        <!-- Title -->
+        <div class="text-center mb-5">
+            <h2>Accessories Collection</h2>
+            <p class="text-muted">
+                Complete your style with premium accessories
+            </p>
+        </div>
 
-          <div class="row g-4">
+        <div class="row g-4">
 
-              <!-- Item 1 -->
-              <div class="col-lg-3 col-md-6">
-                  <div class="accessory-card text-center">
+            <!-- Item 1 -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+                <div class="accessory-card text-center position-relative">
 
-                      <img src="assets/img/watch1.jpg"
-                           class="img-fluid mb-3 accessory-img">
+                    <!-- ICONS -->
+                    <div class="accessory-actions">
+                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a href="#"><i class="fa-solid fa-code-compare"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </div>
 
-                      <h5>Luxury Watch</h5>
-                      <p class="text-danger fw-bold">৳ 2,500</p>
+                    <!-- IMAGE -->
+                    <a href="shop-details.html">
+                        <img src="assets/img/watch1.jpg"
+                             class="img-fluid mb-3 accessory-img">
+                    </a>
 
-                      <a href="#" class="btn btn-outline-dark btn-sm">
-                          View Details
-                      </a>
+                    <!-- NAME -->
+                    <a href="shop-details.html" class="text-decoration-none text-dark">
+                        <h5>Luxury Watch</h5>
+                    </a>
 
-                  </div>
-              </div>
+                    <p class="text-danger fw-bold">
+                        <i class="fa-solid fa-bangladeshi-taka-sign"></i> 2,500
+                    </p>
 
-              <!-- Item 2 -->
-              <div class="col-lg-3 col-md-6">
-                  <div class="accessory-card text-center">
+                    <a href="#" class="btn btn-outline-dark btn-sm">
+                        View Details
+                    </a>
 
-                      <img src="assets/img/bag1.jpg"
-                           class="img-fluid mb-3 accessory-img">
+                </div>
+            </div>
 
-                      <h5>Leather Bag</h5>
-                      <p class="text-danger fw-bold">৳ 1,800</p>
+            <!-- Item 2 -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+                <div class="accessory-card text-center position-relative">
 
-                      <a href="#" class="btn btn-outline-dark btn-sm">
-                          View Details
-                      </a>
+                    <div class="accessory-actions">
+                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a href="#"><i class="fa-solid fa-code-compare"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </div>
 
-                  </div>
-              </div>
+                    <a href="shop-details.html">
+                        <img src="assets/img/bag1.jpg"
+                             class="img-fluid mb-3 accessory-img">
+                    </a>
 
-              <!-- Item 3 -->
-              <div class="col-lg-3 col-md-6">
-                  <div class="accessory-card text-center">
+                    <a href="shop-details.html" class="text-decoration-none text-dark">
+                        <h5>Leather Bag</h5>
+                    </a>
 
-                      <img src="assets/img/belt2.jpg"
-                           class="img-fluid mb-3 accessory-img">
+                    <p class="text-danger fw-bold">
+                        <i class="fa-solid fa-bangladeshi-taka-sign"></i> 1,800
+                    </p>
 
-                      <h5>Premium Belt</h5>
-                      <p class="text-danger fw-bold">৳ 950</p>
+                    <a href="#" class="btn btn-outline-dark btn-sm">
+                        View Details
+                    </a>
 
-                      <a href="#" class="btn btn-outline-dark btn-sm">
-                          View Details
-                      </a>
+                </div>
+            </div>
 
-                  </div>
-              </div>
+            <!-- Item 3 -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+                <div class="accessory-card text-center position-relative">
 
-              <!-- Item 4 -->
-              <div class="col-lg-3 col-md-6">
-                  <div class="accessory-card text-center">
+                    <div class="accessory-actions">
+                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a href="#"><i class="fa-solid fa-code-compare"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </div>
 
-                      <img src="assets/img/sunglass1.jpg"
-                           class="img-fluid mb-3 accessory-img">
+                    <a href="shop-details.html">
+                        <img src="assets/img/belt2.jpg"
+                             class="img-fluid mb-3 accessory-img">
+                    </a>
 
-                      <h5>Stylish Sunglass</h5>
-                      <p class="text-danger fw-bold">৳ 1,200</p>
+                    <a href="shop-details.html" class="text-decoration-none text-dark">
+                        <h5>Premium Belt</h5>
+                    </a>
 
-                      <a href="#" class="btn btn-outline-dark btn-sm">
-                          View Details
-                      </a>
+                    <p class="text-danger fw-bold">
+                        <i class="fa-solid fa-bangladeshi-taka-sign"></i> 950
+                    </p>
 
-                  </div>
-              </div>
+                    <a href="#" class="btn btn-outline-dark btn-sm">
+                        View Details
+                    </a>
 
-          </div>
+                </div>
+            </div>
 
-      </div>
+            <!-- Item 4 -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+                <div class="accessory-card text-center position-relative">
 
-  </section>
-  <section class="py-5 bg-light">
+                    <div class="accessory-actions">
+                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a href="#"><i class="fa-solid fa-code-compare"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </div>
+
+                    <a href="shop-details.html">
+                        <img src="assets/img/sunglass1.jpg"
+                             class="img-fluid mb-3 accessory-img">
+                    </a>
+
+                    <a href="shop-details.html" class="text-decoration-none text-dark">
+                        <h5>Stylish Sunglass</h5>
+                    </a>
+
+                    <p class="text-danger fw-bold">
+                        <i class="fa-solid fa-bangladeshi-taka-sign"></i> 1,200
+                    </p>
+
+                    <a href="#" class="btn btn-outline-dark btn-sm">
+                        View Details
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ACCESSORIES SECTION END-->
+
+<!-- WHY CHOOSE US SECTION -->
+  <section class="py-5 bg-secondary-subtle">
 
       <div class="container text-center">
 
@@ -474,11 +1065,11 @@
           <div class="row g-4">
 
               <!-- Item -->
-              <div class="col-md-3">
+              <div class="col-6 col-sm-6 col-md-4 col-lg-3">
                   <div class="why-card p-4">
 
                       <div class="why-icon mb-3">
-                          🚚
+                          <i class="fa fa-truck fa-2x text-success mb-3"></i>
                       </div>
 
                       <h5>Free Delivery</h5>
@@ -490,11 +1081,11 @@
               </div>
 
               <!-- Item -->
-              <div class="col-md-3">
+              <div class="col-6 col-sm-6 col-md-4 col-lg-3">
                   <div class="why-card p-4">
 
                       <div class="why-icon mb-3">
-                          🔒
+                          <i class="fa fa-star fa-2x text-success mb-3"></i>
                       </div>
 
                       <h5>Secure Payment</h5>
@@ -506,11 +1097,11 @@
               </div>
 
               <!-- Item -->
-              <div class="col-md-3">
+              <div class="col-6 col-sm-6 col-md-4 col-lg-3">
                   <div class="why-card p-4">
 
                       <div class="why-icon mb-3">
-                          ↩️
+                          <i class="fa fa-rotate-left fa-2x text-success mb-3"></i>
                       </div>
 
                       <h5>Easy Return</h5>
@@ -522,11 +1113,11 @@
               </div>
 
               <!-- Item -->
-              <div class="col-md-3">
+              <div class="col-6 col-sm-6 col-md-4 col-lg-3">
                   <div class="why-card p-4">
 
                       <div class="why-icon mb-3">
-                          💬
+                          <i class="fa fa-headset fa-2x text-success mb-3"></i>
                       </div>
 
                       <h5>24/7 Support</h5>
@@ -542,297 +1133,633 @@
       </div>
 
   </section>
-  <section class="py-5 bg-warning-subtle">
+<!-- WHY CHOOSE US SECTION END-->
+
+<!-- REVIEW SECTION -->
+<section class="py-5 bg-success-subtle">
+    <div class="container">
+
+        <h2 class="text-center mb-5">What Our Customers Say</h2>
+
+        <div id="reviewSlider" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-indicators" style="margin-bottom: -20px;">
+                <button type="button" data-bs-target="#reviewSlider" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#reviewSlider" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#reviewSlider" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item review-carousel-item active">
+                    <div class="d-flex justify-content-center">
+                        <div class="review-card text-center p-4">
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p>"Amazing quality products! Fast delivery."</p>
+                            <h6 class="mt-3">— John Doe</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item review-carousel-item">
+                    <div class="d-flex justify-content-center">
+                        <div class="review-card text-center p-4">
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p>"Great service and support. Highly recommended!"</p>
+                            <h6 class="mt-3">— Sarah Khan</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item review-carousel-item">
+                    <div class="d-flex justify-content-center">
+                        <div class="review-card text-center p-4">
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p>"Best shopping experience ever!"</p>
+                            <h6 class="mt-3">— Ahmed Ali</h6>
+                        </div>
+                    </div>
+                </div>
 
-      <div class="container">
+            </div>
 
-          <h2 class="text-center mb-5">What Our Customers Say</h2>
+            <button class="carousel-control-prev" type="button" data-bs-target="#reviewSlider" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" style="filter: invert(1);"></span>
+            </button>
 
-          <div id="reviewSlider" class="carousel slide" data-bs-ride="carousel">
+            <button class="carousel-control-next" type="button" data-bs-target="#reviewSlider" data-bs-slide="next">
+                <span class="carousel-control-next-icon" style="filter: invert(1);"></span>
+            </button>
 
-              <!-- Dots -->
-              <div class="carousel-indicators">
-                  <button type="button" data-bs-target="#reviewSlider" data-bs-slide-to="0" class="active"></button>
-                  <button type="button" data-bs-target="#reviewSlider" data-bs-slide-to="1"></button>
-                  <button type="button" data-bs-target="#reviewSlider" data-bs-slide-to="2"></button>
-              </div>
+        </div>
+    </div>
+</section>
+<!-- REVIEW SECTION END-->
 
-              <div class="carousel-inner">
+<!-- BEST SELLING PRODUCTS -->
+<section class="py-5">
 
-                  <!-- Slide 1 -->
-                  <div class="carousel-item active">
-                      <div class="d-flex justify-content-center">
+    <div class="container ">
 
-                          <div class="review-card text-center p-4">
-                              <div class="stars mb-2">⭐⭐⭐⭐⭐</div>
-                              <p>"Amazing quality products! Fast delivery."</p>
-                              <h6 class="mt-3">— John Doe</h6>
-                          </div>
+        <div class="text-center mb-4">
 
-                      </div>
-                  </div>
+            <h2 class="section-title mb-0">
+                <i class="fa-solid fa-fire" style="color: rgb(255, 144, 59);"></i> Best Selling Products
+            </h2>
 
-                  <!-- Slide 2 -->
-                  <div class="carousel-item">
-                      <div class="d-flex justify-content-center">
+        </div>
 
-                          <div class="review-card text-center p-4">
-                              <div class="stars mb-2">⭐⭐⭐⭐⭐</div>
-                              <p>"Great service and support. Highly recommended!"</p>
-                              <h6 class="mt-3">— Sarah Khan</h6>
-                          </div>
+        <!-- SWIPER -->
+        <div class="swiper bestSellerSwiper">
 
-                      </div>
-                  </div>
+            <div class="swiper-wrapper">
 
-                  <!-- Slide 3 -->
-                  <div class="carousel-item">
-                      <div class="d-flex justify-content-center">
+                <!-- PRODUCT 1 -->
+                <div class="swiper-slide">
 
-                          <div class="review-card text-center p-4">
-                              <div class="stars mb-2">⭐⭐⭐⭐⭐</div>
-                              <p>"Best shopping experience ever!"</p>
-                              <h6 class="mt-3">— Ahmed Ali</h6>
-                          </div>
+                    <div class="card product-card h-100 border-0 shadow-sm">
 
-                      </div>
-                  </div>
+                        <div class="product-img position-relative overflow-hidden">
 
-              </div>
+                            <a href="shop-details.html">
 
-              <!-- Left Arrow -->
-              <button class="carousel-control-prev" type="button" data-bs-target="#reviewSlider" data-bs-slide="prev">
-                  <span class="carousel-control-prev-icon"></span>
-              </button>
+                                <img src="assets/img/big1.jpg"
+                                     class="img-fluid w-100"
+                                     alt="Product">
 
-              <!-- Right Arrow -->
-              <button class="carousel-control-next" type="button" data-bs-target="#reviewSlider" data-bs-slide="next">
-                  <span class="carousel-control-next-icon"></span>
-              </button>
+                            </a>
 
-          </div>
+                            <!-- ACTIONS -->
+                            <div class="product-actions">
 
-      </div>
+                                <a href="#">
+                                    <i class="fa-regular fa-heart"></i>
+                                </a>
 
-  </section>
-  <section class="py-5">
+                                <a href="#">
+                                    <i class="fa-solid fa-code-compare"></i>
+                                </a>
 
-      <div class="container">
+                                <a href="#">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                </a>
 
-          <h2 class="text-center mb-5">
-              🔥 Best Selling Products
-          </h2>
+                            </div>
 
-          <div class="row g-4">
+                        </div>
 
-              <!-- Product 1 -->
-              <div class="col-lg-3 col-md-6">
+                        <div class="card-body text-center">
 
-                  <div class="card product-card h-100 position-relative">
+                            <h6 class="product-title mb-2">
+                                Premium Panjabi
+                            </h6>
 
-                    <span class="badge bg-danger position-absolute m-2">
-                        Best Seller
-                    </span>
+                            <p class="fw-bold text-success mb-3">
+                                <i class="fa-solid fa-bangladeshi-taka-sign"></i>1200
+                            </p>
 
-                      <img src="assets/img/w14.jpg"
-                           class="card-img-top product-img">
+                            <a href="shop-details.html"
+                               class="btn btn-outline-dark btn-sm px-4">
 
-                      <div class="card-body text-center">
+                                View Details
 
-                          <h5>Stylish Shirt</h5>
+                            </a>
 
-                          <p class="text-success fw-bold">
-                              ৳ 2,500
-                          </p>
+                        </div>
 
-                          <a href="shop-details.html"
-                             class="btn btn-outline-dark btn-sm mt-2">
-                              View Details
-                          </a>
+                    </div>
 
-                      </div>
+                </div>
 
-                  </div>
+                <!-- PRODUCT 2 -->
+                <div class="swiper-slide">
 
-              </div>
+                    <div class="card product-card h-100 border-0 shadow-sm">
 
-              <!-- Product 2 -->
-              <div class="col-lg-3 col-md-6">
+                        <div class="product-img position-relative overflow-hidden">
 
-                  <div class="card product-card h-100 position-relative">
+                            <a href="shop-details.html">
 
-                    <span class="badge bg-danger position-absolute m-2">
-                        Best Seller
-                    </span>
+                                <img src="assets/img/big2.jpg"
+                                     class="img-fluid w-100"
+                                     alt="Product">
 
-                      <img src="assets/img/big7.jpg"
-                           class="card-img-top product-img">
+                            </a>
 
-                      <div class="card-body text-center">
+                            <div class="product-actions">
 
-                          <h5>Casual Hoodie</h5>
+                                <a href="#">
+                                    <i class="fa-regular fa-heart"></i>
+                                </a>
 
-                          <p class="text-success fw-bold">
-                              ৳ 3,000
-                          </p>
+                                <a href="#">
+                                    <i class="fa-solid fa-code-compare"></i>
+                                </a>
 
-                          <a href="shop-details.html"
-                             class="btn btn-outline-dark btn-sm mt-2">
-                              View Details
-                          </a>
+                                <a href="#">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                </a>
 
-                      </div>
+                            </div>
 
-                  </div>
+                        </div>
 
-              </div>
+                        <div class="card-body text-center">
 
-              <!-- Product 3 -->
-              <div class="col-lg-3 col-md-6">
+                            <h6 class="product-title mb-2">
+                                Stylish Shirt
+                            </h6>
 
-                  <div class="card product-card h-100 position-relative">
+                            <p class="fw-bold text-success mb-3">
+                                <i class="fa-solid fa-bangladeshi-taka-sign"></i> 950
+                            </p>
 
-                    <span class="badge bg-danger position-absolute m-2">
-                        Best Seller
-                    </span>
+                            <a href="shop-details.html"
+                               class="btn btn-outline-dark btn-sm px-4">
+                                View Details
+                            </a>
 
-                      <img src="assets/img/w3.jpg"
-                           class="card-img-top product-img">
+                        </div>
 
-                      <div class="card-body text-center">
+                    </div>
 
-                          <h5>Premium Panjabi</h5>
+                </div>
 
-                          <p class="text-success fw-bold">
-                              ৳ 2,800
-                          </p>
+                <!-- PRODUCT 3 -->
+                <div class="swiper-slide">
 
-                          <a href="shop-details.html"
-                             class="btn btn-outline-dark btn-sm mt-2">
-                              View Details
-                          </a>
+                    <div class="card product-card h-100 border-0 shadow-sm">
 
-                      </div>
+                        <div class="product-img position-relative overflow-hidden">
 
-                  </div>
+                            <a href="shop-details.html">
 
-              </div>
+                                <img src="assets/img/big3.jpg"
+                                     class="img-fluid w-100"
+                                     alt="Product">
 
-              <!-- Product 4 -->
-              <div class="col-lg-3 col-md-6">
+                            </a>
 
-                  <div class="card product-card h-100 position-relative">
+                            <div class="product-actions">
 
-                    <span class="badge bg-danger position-absolute m-2">
-                        Best Seller
-                    </span>
+                                <a href="#">
+                                    <i class="fa-regular fa-heart"></i>
+                                </a>
 
-                      <img src="assets/img/w1.jpg"
-                           class="card-img-top product-img">
+                                <a href="#">
+                                    <i class="fa-solid fa-code-compare"></i>
+                                </a>
 
-                      <div class="card-body text-center">
+                                <a href="#">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                </a>
 
-                          <h5>Classic T-Shirt</h5>
+                            </div>
 
-                          <p class="text-success fw-bold">
-                              ৳ 1,500
-                          </p>
+                        </div>
 
-                          <a href="shop-details.html"
-                             class="btn btn-outline-dark btn-sm mt-2">
-                              View Details
-                          </a>
+                        <div class="card-body text-center">
 
-                      </div>
+                            <h6 class="product-title mb-2">
+                                Casual T-Shirt
+                            </h6>
 
-                  </div>
+                            <p class="fw-bold text-success mb-3">
+                                <i class="fa-solid fa-bangladeshi-taka-sign"></i>700
+                            </p>
 
-              </div>
+                            <a href="shop-details.html"
+                               class="btn btn-outline-dark btn-sm px-4">
 
-          </div>
+                                View Details
 
-      </div>
+                            </a>
 
-  </section>
-  <!--Footer start-->
-  <footer class="bg-dark text-light pt-5">
+                        </div>
 
-      <div class="container-fluid px-5">
+                    </div>
 
-          <div class="row g-4">
+                </div>
 
-              <!-- Brand -->
-              <div class="col-md-3 ">
-                  <h4>SmDuknang</h4>
-                  <hr>
+                <!-- PRODUCT 4 -->
+                <div class="swiper-slide">
 
-                  <p>
-                      SmDuknang is a traditional clothing brand in Bangladesh, offering beautifully crafted ethnic wear that blends cultural heritage with modern style.
+                    <div class="card product-card h-100 border-0 shadow-sm">
+
+                        <div class="product-img position-relative overflow-hidden">
+
+                            <a href="shop-details.html">
+
+                                <img src="assets/img/big4.jpg"
+                                     class="img-fluid w-100"
+                                     alt="Product">
+
+                            </a>
+
+                            <div class="product-actions">
+
+                                <a href="#">
+                                    <i class="fa-regular fa-heart"></i>
+                                </a>
+
+                                <a href="#">
+                                    <i class="fa-solid fa-code-compare"></i>
+                                </a>
+
+                                <a href="#">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                        <div class="card-body text-center">
+
+                            <h6 class="product-title mb-2">
+                                Elegant Punjabi
+                            </h6>
+
+                            <p class="fw-bold text-success mb-3">
+                                <i class="fa-solid fa-bangladeshi-taka-sign"></i> 1400
+                            </p>
+
+                            <a href="shop-details.html"
+                               class="btn btn-outline-dark btn-sm px-4">
+
+                                View Details
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--BEST SELL SECTION END-->
+<section>
+    <!-- VIEW ALL -->
+    <div class="text-center mb-4">
+
+        <a href="shop-grid.html"
+           class="btn btn-dark px-4 py-2 rounded-pill">
+
+            View All
+            <i class="fa-solid fa-arrow-right ms-2"></i>
+
+        </a>
+
+    </div>
+</section>
+
+<!-- SEARCH MODAL -->
+<div class="offcanvas offcanvas-top"
+     tabindex="-1"
+     id="searchSidebar">
+
+    <div class="offcanvas-header">
+        <h5>Search</h5>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas">
+        </button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <input type="text"
+               class="form-control"
+               placeholder="Search products...">
+
+    </div>
+
+</div>
+
+<!--CART SIDEBAR-->
+<div class="offcanvas offcanvas-end cart-sidebar"
+     tabindex="-1"
+     id="cartSidebar">
+
+    <div class="offcanvas-header">
+        <h5>Your Cart (2)</h5>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas">
+        </button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <!-- Item -->
+
+        <div class="cart-item">
+
+            <img src="assets/img/big7.jpg" alt="">
+
+            <div class="cart-info">
+                <h6>Wireless Headphone</h6>
+                <p>$89 × 1</p>
+            </div>
+
+            <button class="remove-btn">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <!-- Item -->
+
+        <div class="cart-item">
+
+            <img src="assets/img/big2.jpg" alt="">
+
+            <div class="cart-info">
+                <h6>Smart Watch</h6>
+                <p>$120 × 1</p>
+            </div>
+
+            <button class="remove-btn">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="cart-footer">
+
+        <div class="cart-total">
+            <span>Subtotal</span>
+            <strong>$209</strong>
+        </div>
+
+        <a href="cart.html"
+           class="btn btn-dark w-100 mb-2">
+            View Cart
+        </a>
+
+        <a href="checkout.html"
+           class="btn btn-success w-100">
+            Checkout
+        </a>
+
+    </div>
+
+</div>
+
+  <!-- FOOTER START -->
+  <footer class="modern-footer pt-5">
+
+      <div class="container px-lg-5 px-4">
+
+          <div class="row g-5">
+
+              <!-- BRAND -->
+              <div class="col-12 col-md-6 col-lg-4">
+
+                  <h3 class="footer-logo">
+                      SmDuknang
+                  </h3>
+
+                  <p class="footer-text mt-4">
+
+                      SmDuknang is a traditional clothing brand in Bangladesh,
+                      offering beautifully crafted ethnic wear that blends
+                      cultural heritage with modern style.
+
                   </p>
 
-                  <h5>Stay Connected</h5>
+                  <!-- SOCIAL -->
+                  <div class="footer-social mt-4">
 
-                  <div class="social-icons mt-3">
-                      <i class="fa-brands fa-facebook"></i>
-                      <i class="fa-brands fa-twitter"></i>
-                      <i class="fa-brands fa-instagram"></i>
-                      <i class="fa-solid fa-phone"></i>
-                      <i class="fa-solid fa-envelope"></i>
+                      <a href="#">
+                          <i class="fa-brands fa-facebook-f"></i>
+                      </a>
+
+                      <a href="#">
+                          <i class="fa-brands fa-instagram"></i>
+                      </a>
+
+                      <a href="#">
+                          <i class="fa-brands fa-twitter"></i>
+                      </a>
+
+                      <a href="#">
+                          <i class="fa-brands fa-youtube"></i>
+                      </a>
+
                   </div>
+
               </div>
 
-              <!-- Customer Service -->
-              <div class="col-md-3 ">
-                  <h4>Customer Service</h4>
-                  <hr>
+              <!-- QUICK LINKS -->
+              <div class="col-lg-2 col-md-6">
+
+                  <h5 class="footer-title">
+                      Quick Links
+                  </h5>
 
                   <ul class="footer-links">
-                      <li>Privacy & Policy</li>
-                      <li>Terms and Conditions</li>
-                      <li>Help Center</li>
-                      <li>Transaction Services Agreement</li>
+
+                      <li>
+                          <a href="index.html">
+                              Home
+                          </a>
+                      </li>
+
+                      <li>
+                          <a href="about.html">
+                              About
+                          </a>
+                      </li>
+
+                      <li>
+                          <a href="shop-grid.html">
+                              Shop
+                          </a>
+                      </li>
+
+                      <li>
+                          <a href="contact.html">
+                              Contact
+                          </a>
+                      </li>
+
                   </ul>
+
               </div>
 
-              <!-- Contact -->
-              <div class="col-md-3 ">
-                  <h4>Contact</h4>
-                  <hr>
+              <!-- CUSTOMER SERVICE -->
+              <div class="col-lg-3 col-md-6">
 
-                  <p><i class="fa-solid fa-phone text-info"></i> +08801880318828</p>
-                  <p><i class="fa-solid fa-phone text-info"></i> +08801866699504</p>
+                  <h5 class="footer-title">
+                      Customer Service
+                  </h5>
 
-                  <p>
-                      <i class="fa-solid fa-envelope text-info"></i>
-                      <a href="mailto:sumueltripura77@gmail.com">sumueltripura77@gmail.com</a>
-                  </p>
+                  <ul class="footer-links">
+
+                      <li>
+                          <a href="privacy-policy.html">
+                              Privacy Policy
+                          </a>
+                      </li>
+
+                      <li>
+                          <a href="terms-conditions.html">
+                              Terms & Conditions
+                          </a>
+                      </li>
+
+                      <li>
+                          <a href="help-center.html">
+                              Help Center
+                          </a>
+                      </li>
+
+                      <li>
+                          <a href="return-policy.html">
+                              Return Policy
+                          </a>
+                      </li>
+
+                  </ul>
+
               </div>
 
-              <!-- Address -->
-              <div class="col-md-3 ">
-                  <h4>Address</h4>
-                  <hr>
+              <!-- CONTACT -->
+              <div class="col-lg-3 col-md-6">
 
-                  <p>Ka-21 South Kuril, Dhaka 1229</p>
+                  <h5 class="footer-title">
+                      Contact Info
+                  </h5>
 
-                  <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d27719.88759394791!2d90.4200192!3d23.805952!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sbd!4v1777237303292!5m2!1sen!2sbd" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                  </iframe>
+                  <div class="footer-contact">
+
+                      <p>
+
+                          <i class="fa-solid fa-phone"></i>
+                          +8801880318828
+
+                      </p>
+
+                      <p>
+
+                          <i class="fa-solid fa-phone"></i>
+                          +8801866699504
+
+                      </p>
+
+                      <p>
+
+                          <i class="fa-solid fa-envelope"></i>
+
+                          <a href="mailto:sumueltripura77@gmail.com">
+                              sumueltripura77@gmail.com
+                          </a>
+
+                      </p>
+
+                      <p>
+
+                          <i class="fa-solid fa-location-dot"></i>
+                          Ka-21 South Kuril, Dhaka 1229
+
+                      </p>
+
+                  </div>
 
               </div>
 
           </div>
 
-      </div>
+          <!-- FOOTER BOTTOM -->
+          <div class="footer-bottom">
 
-      <!-- Bottom -->
-      <div class="text-center py-3 mt-4 border-top border-secondary">
-          <p>© 2026 SmDuknang. All rights reserved. Developed by SUMUEL TRIPURA.</p>
+              <p class="mb-0">
+
+                  © 2026 SmDuknang. All Rights Reserved.
+                  Developed by SUMUEL TRIPURA.
+
+              </p>
+
+          </div>
+
       </div>
 
   </footer>
-  <!--Footer end-->
+  <!-- FOOTER END -->
 
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="assets/js/bootstrap.bundle.js"></script>
   <script src="assets/js/custom.js"></script>
+
 </body>
 </html>

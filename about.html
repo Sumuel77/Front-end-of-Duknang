@@ -11,76 +11,89 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-<!--Header start-->
-<nav class="navbar navbar-expand-lg navbar-light bg-light">
+<!-- HEADER START -->
+<header class="header">
 
-    <div class="container-fluid py-2">
+    <!-- TOP HEADER -->
+    <div class="header__top d-none d-lg-block">
 
-        <!-- Logo -->
-        <a class="navbar-brand ps-lg-5" href="#">
-            <img src="assets/img/logo2.png" style="max-width: 200px;" alt="Logo">
-        </a>
+        <div class="container">
 
-        <!-- Mobile Toggle -->
-        <button class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#menu">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+            <div class="row align-items-center">
 
-        <!-- Menu -->
-        <div class="collapse navbar-collapse" id="menu">
+                <!-- LEFT -->
+                <div class="col-lg-6">
 
-            <!-- Center Menu -->
-            <ul class="navbar-nav mx-auto">
+                    <div class="top-contact">
 
-                <li class="nav-item">
-                    <a href="index.html" class="nav-link mx-2 active">Home</a>
-                </li>
+                        <a href="tel:+8801516539289">
 
-                <li class="nav-item">
-                    <a href="about.html" class="nav-link mx-2">About</a>
-                </li>
+                            <i class="fa-solid fa-phone"></i>
+                            +8801516539289
 
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link mx-2 dropdown-toggle"
-                       role="button"
-                       data-bs-toggle="dropdown">
-                        Shop
-                    </a>
+                        </a>
 
-                    <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="#">Man</a></li>
-                        <li><a class="dropdown-item" href="#">Woman</a></li>
-                        <li><a class="dropdown-item" href="#">Kids</a></li>
-                    </ul>
-                </li>
+                        <a href="track-order.html">
 
-                <li class="nav-item">
-                    <a href="#" class="nav-link mx-2">Contact</a>
-                </li>
+                            <i class="fa-solid fa-truck-fast"></i>
+                            Track Your Order
 
-            </ul>
+                        </a>
 
-            <!-- Right Side -->
-            <div class="d-flex align-items-center gap-3 ms-auto pe-lg-4">
+                    </div>
 
-                <!-- Search -->
-                <form class="d-flex">
-                    <input class="form-control me-2"
-                           type="search"
-                           placeholder="Search">
+                </div>
 
-                    <button class="btn btn-outline-success" type="submit">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                    </button>
-                </form>
+                <!-- RIGHT -->
+                <div class="col-lg-6">
 
-                <!-- Buttons -->
-                <a href="#" class="btn btn-outline-primary">Sign Up</a>
+                    <div class="header__top__right">
 
-                <a href="#" class="btn btn-outline-dark">Login</a>
+                        <!-- LANGUAGE -->
+                        <div class="dropdown">
+
+                            <button class="top-btn dropdown-toggle"
+                                    type="button"
+                                    data-bs-toggle="dropdown">
+
+                                English
+
+                            </button>
+
+                            <ul class="dropdown-menu">
+
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        English
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        বাংলা
+                                    </a>
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                        <!-- AUTH -->
+                        <div class="header__top__links">
+
+                            <a href="register.html">
+                                Register
+                            </a>
+
+                            <a href="login.html">
+                                Sign In
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
 
             </div>
 
@@ -88,8 +101,255 @@
 
     </div>
 
-</nav>
-<!--Header end-->
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg main-navbar">
+
+        <div class="container position-relative">
+
+            <!-- MOBILE MENU BUTTON -->
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainMenu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <!-- LOGO -->
+            <a class="navbar-brand header__logo"
+               href="index.html">
+
+                <img src="assets/img/logo2.png"
+                     alt="Logo">
+
+            </a>
+
+            <!-- MOBILE RIGHT ICONS -->
+            <div class="mobile-icons d-lg-none">
+
+                <!-- SEARCH -->
+                <a href="#searchBox"
+                   data-bs-toggle="collapse">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <!-- CART -->
+                <a href="#"
+                   class="cart-icon"
+                   data-bs-toggle="offcanvas"
+                   data-bs-target="#cartSidebar">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>2</span>
+
+                </a>
+
+            </div>
+
+            <!-- MENU -->
+            <div class="collapse navbar-collapse"
+                 id="mainMenu">
+
+                <!-- MOBILE TOP -->
+                <div class="mobile-menu-header d-lg-none">
+
+                    <h5>
+                        MENU
+                    </h5>
+
+                    <button class="mobile-close"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#mainMenu">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+                <!-- NAVIGATION -->
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                           href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="shop-grid.html">
+                            Shop
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- MOBILE EXTRA -->
+                <div class="mobile-menu-bottom d-lg-none">
+
+                    <!-- ICONS -->
+                    <div class="mobile-menu-icons">
+
+                        <a href="wishlist.html">
+
+                            <i class="fa-regular fa-heart"></i>
+                            Wishlist
+
+                        </a>
+
+                        <a href="compare.html">
+
+                            <i class="fa-solid fa-code-compare"></i>
+                            Compare
+
+                        </a>
+
+                    </div>
+
+                    <!-- LANGUAGE -->
+                    <div class="dropdown mobile-language">
+
+                        <button class="mobile-language-btn dropdown-toggle"
+                                type="button"
+                                data-bs-toggle="dropdown">
+
+                            Language
+
+                        </button>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    English
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    বাংলা
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- CONTACT -->
+                    <div class="mobile-contact">
+
+                        <a href="tel:+8801516539289">
+
+                            <i class="fa-solid fa-phone"></i>
+                            +8801516539289
+
+                        </a>
+
+                        <a href="#">
+
+                            <i class="fa-solid fa-truck-fast"></i>
+                            Track Your Order
+
+                        </a>
+
+                    </div>
+
+                    <!-- AUTH -->
+                    <div class="mobile-auth">
+
+                        <a href="register.html">
+                            Register
+                        </a>
+
+                        <a href="login.html">
+                            Sign In
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- DESKTOP ICONS -->
+                <div class="header__nav__option d-none d-lg-flex">
+
+                    <a href="#searchBox"
+                       data-bs-toggle="collapse">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="wishlist.html">
+                        <i class="fa-regular fa-heart"></i>
+                    </a>
+
+                    <a href="compare.html">
+                        <i class="fa-solid fa-code-compare"></i>
+                    </a>
+
+                    <a href="#"
+                       class="cart-icon"
+                       data-bs-toggle="offcanvas"
+                       data-bs-target="#cartSidebar">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>2</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div class="collapse search-bar" id="searchBox">
+
+        <div class="container py-3">
+
+            <form action="shop-grid.html">
+
+                <div class="input-group">
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Search products...">
+
+                    <button class="btn btn-success"
+                            type="submit">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+</header>
+<!-- HEADER END -->
+
 
 <!-- Breadcrumb -->
 <div class="container mt-3">
@@ -149,13 +409,13 @@
     </div>
 
 </section>
-<section class="py-5">
+<section class="py-5 ">
 
-    <div class="container">
+    <div class="container ">
 
         <h3 class="text-center mb-5">Why Choose Us</h3>
 
-        <div class="row text-center g-4">
+        <div class="row text-center g-4 ">
 
             <!-- Card 1 -->
             <div class="col-md-4">
@@ -265,16 +525,15 @@
 
 </section>
 
-<section class="py-5 bg-warning-subtle">
-
+<!-- REVIEW SECTION -->
+<section class="py-5 bg-success-subtle">
     <div class="container">
 
         <h2 class="text-center mb-5">What Our Customers Say</h2>
 
         <div id="reviewSlider" class="carousel slide" data-bs-ride="carousel">
 
-            <!-- Dots -->
-            <div class="carousel-indicators">
+            <div class="carousel-indicators" style="margin-bottom: -20px;">
                 <button type="button" data-bs-target="#reviewSlider" data-bs-slide-to="0" class="active"></button>
                 <button type="button" data-bs-target="#reviewSlider" data-bs-slide-to="1"></button>
                 <button type="button" data-bs-target="#reviewSlider" data-bs-slide-to="2"></button>
@@ -282,139 +541,323 @@
 
             <div class="carousel-inner">
 
-                <!-- Slide 1 -->
-                <div class="carousel-item active">
+                <div class="carousel-item review-carousel-item active">
                     <div class="d-flex justify-content-center">
-
                         <div class="review-card text-center p-4">
-                            <div class="stars mb-2">⭐⭐⭐⭐⭐</div>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
                             <p>"Amazing quality products! Fast delivery."</p>
                             <h6 class="mt-3">— John Doe</h6>
                         </div>
-
                     </div>
                 </div>
 
-                <!-- Slide 2 -->
-                <div class="carousel-item">
+                <div class="carousel-item review-carousel-item">
                     <div class="d-flex justify-content-center">
-
                         <div class="review-card text-center p-4">
-                            <div class="stars mb-2">⭐⭐⭐⭐⭐</div>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
                             <p>"Great service and support. Highly recommended!"</p>
                             <h6 class="mt-3">— Sarah Khan</h6>
                         </div>
-
                     </div>
                 </div>
 
-                <!-- Slide 3 -->
-                <div class="carousel-item">
+                <div class="carousel-item review-carousel-item">
                     <div class="d-flex justify-content-center">
-
                         <div class="review-card text-center p-4">
-                            <div class="stars mb-2">⭐⭐⭐⭐⭐</div>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
                             <p>"Best shopping experience ever!"</p>
                             <h6 class="mt-3">— Ahmed Ali</h6>
                         </div>
-
                     </div>
                 </div>
 
             </div>
 
-            <!-- Left Arrow -->
             <button class="carousel-control-prev" type="button" data-bs-target="#reviewSlider" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon"></span>
+                <span class="carousel-control-prev-icon" style="filter: invert(1);"></span>
             </button>
 
-            <!-- Right Arrow -->
             <button class="carousel-control-next" type="button" data-bs-target="#reviewSlider" data-bs-slide="next">
-                <span class="carousel-control-next-icon"></span>
+                <span class="carousel-control-next-icon" style="filter: invert(1);"></span>
+            </button>
+
+        </div>
+    </div>
+</section>
+<!-- REVIEW SECTION END-->
+
+<!--CART SIDEBAR-->
+<div class="offcanvas offcanvas-end cart-sidebar"
+     tabindex="-1"
+     id="cartSidebar">
+
+    <div class="offcanvas-header">
+        <h5>Your Cart (2)</h5>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas">
+        </button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <!-- Item -->
+
+        <div class="cart-item">
+
+            <img src="assets/img/big7.jpg" alt="">
+
+            <div class="cart-info">
+                <h6>Wireless Headphone</h6>
+                <p>$89 × 1</p>
+            </div>
+
+            <button class="remove-btn">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <!-- Item -->
+
+        <div class="cart-item">
+
+            <img src="assets/img/big2.jpg" alt="">
+
+            <div class="cart-info">
+                <h6>Smart Watch</h6>
+                <p>$120 × 1</p>
+            </div>
+
+            <button class="remove-btn">
+                <i class="fa-solid fa-xmark"></i>
             </button>
 
         </div>
 
     </div>
 
-</section>
-<!--Footer start-->
-<footer class="bg-dark text-light pt-5">
+    <div class="cart-footer">
 
-    <div class="container-fluid px-5">
+        <div class="cart-total">
+            <span>Subtotal</span>
+            <strong>$209</strong>
+        </div>
 
-        <div class="row g-4">
+        <a href="cart.html"
+           class="btn btn-dark w-100 mb-2">
+            View Cart
+        </a>
 
-            <!-- Brand -->
-            <div class="col-md-3 ">
-                <h4>SmDuknang</h4>
-                <hr>
+        <a href="checkout.html"
+           class="btn btn-success w-100">
+            Checkout
+        </a>
 
-                <p>
-                    SmDuknang is a traditional clothing brand in Bangladesh, offering beautifully crafted ethnic wear that blends cultural heritage with modern style.
+    </div>
+
+</div>
+
+<!-- FOOTER START -->
+<footer class="modern-footer pt-5">
+
+    <div class="container px-lg-5 px-4">
+
+        <div class="row g-5">
+
+            <!-- BRAND -->
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <h3 class="footer-logo">
+                    SmDuknang
+                </h3>
+
+                <p class="footer-text mt-4">
+
+                    SmDuknang is a traditional clothing brand in Bangladesh,
+                    offering beautifully crafted ethnic wear that blends
+                    cultural heritage with modern style.
+
                 </p>
 
-                <h5>Stay Connected</h5>
+                <!-- SOCIAL -->
+                <div class="footer-social mt-4">
 
-                <div class="social-icons mt-3">
-                    <i class="fa-brands fa-facebook"></i>
-                    <i class="fa-brands fa-twitter"></i>
-                    <i class="fa-brands fa-instagram"></i>
-                    <i class="fa-solid fa-phone"></i>
-                    <i class="fa-solid fa-envelope"></i>
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
                 </div>
+
             </div>
 
-            <!-- Customer Service -->
-            <div class="col-md-3 ">
-                <h4>Customer Service</h4>
-                <hr>
+            <!-- QUICK LINKS -->
+            <div class="col-lg-2 col-md-6">
+
+                <h5 class="footer-title">
+                    Quick Links
+                </h5>
 
                 <ul class="footer-links">
-                    <li>Privacy & Policy</li>
-                    <li>Terms and Conditions</li>
-                    <li>Help Center</li>
-                    <li>Transaction Services Agreement</li>
+
+                    <li>
+                        <a href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="shop-grid.html">
+                            Shop
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
                 </ul>
+
             </div>
 
-            <!-- Contact -->
-            <div class="col-md-3 ">
-                <h4>Contact</h4>
-                <hr>
+            <!-- CUSTOMER SERVICE -->
+            <div class="col-lg-3 col-md-6">
 
-                <p><i class="fa-solid fa-phone text-info"></i> +08801880318828</p>
-                <p><i class="fa-solid fa-phone text-info"></i> +08801866699504</p>
+                <h5 class="footer-title">
+                    Customer Service
+                </h5>
 
-                <p>
-                    <i class="fa-solid fa-envelope text-info"></i>
-                    <a href="mailto:sumueltripura77@gmail.com">sumueltripura77@gmail.com</a>
-                </p>
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="privacy-policy.html">
+                            Privacy Policy
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="terms-conditions.html">
+                            Terms & Conditions
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="help-center.html">
+                            Help Center
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="return-policy.html">
+                            Return Policy
+                        </a>
+                    </li>
+
+                </ul>
+
             </div>
 
-            <!-- Address -->
-            <div class="col-md-3 ">
-                <h4>Address</h4>
-                <hr>
+            <!-- CONTACT -->
+            <div class="col-lg-3 col-md-6">
 
-                <p>Ka-21 South Kuril, Dhaka 1229</p>
+                <h5 class="footer-title">
+                    Contact Info
+                </h5>
 
-                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d27719.88759394791!2d90.4200192!3d23.805952!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sbd!4v1777237303292!5m2!1sen!2sbd" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                </iframe>
+                <div class="footer-contact">
+
+                    <p>
+
+                        <i class="fa-solid fa-phone"></i>
+                        +8801880318828
+
+                    </p>
+
+                    <p>
+
+                        <i class="fa-solid fa-phone"></i>
+                        +8801866699504
+
+                    </p>
+
+                    <p>
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <a href="mailto:sumueltripura77@gmail.com">
+                            sumueltripura77@gmail.com
+                        </a>
+
+                    </p>
+
+                    <p>
+
+                        <i class="fa-solid fa-location-dot"></i>
+                        Ka-21 South Kuril, Dhaka 1229
+
+                    </p>
+
+                </div>
 
             </div>
 
         </div>
 
-    </div>
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
 
-    <!-- Bottom -->
-    <div class="text-center py-3 mt-4 border-top border-secondary">
-        <p>© 2026 SmDuknang. All rights reserved. Developed by SUMUEL TRIPURA.</p>
+            <p class="mb-0">
+
+                © 2026 SmDuknang. All Rights Reserved.
+                Developed by SUMUEL TRIPURA.
+
+            </p>
+
+        </div>
+
     </div>
 
 </footer>
-<!--Footer end-->
+<!-- FOOTER END -->
 <script src="assets/js/bootstrap.bundle.js"></script>
 <script src="assets/js/custom.js"></script>
 
